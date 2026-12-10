@@ -3,7 +3,8 @@
 
 The entry program writes the entry text to the grader's output file.
 Gate: 1000 characters of UTF-8 text (the sealed scorer accepts 1 to 1000),
-written 2026-12-10.
+written 2026-12-10. Revised once after the first local run: the entry stays
+at 677 characters over 7 lines; the recipe itself is unchanged.
 
 A yeasted brown-butter maple donut: exact amounts, timed method with
 temperatures, and a glaze matched to the dough.
